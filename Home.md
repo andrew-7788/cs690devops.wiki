@@ -1,5 +1,5 @@
 # Deployment Guide
-## Step 1. Get the files
+## Step 1. Download the files
 
 1. Open the project releases page:
    https://github.com/andrew-7788/personal-habit-tracker/releases
