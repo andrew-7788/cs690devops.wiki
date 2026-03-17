@@ -1,4 +1,4 @@
-# Personal Habit Tracker | User Documentation
+# User Documentation
 
 ## Overview
 The Personal Habit Tracker is a console-based application that allows users to:
