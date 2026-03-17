@@ -62,5 +62,95 @@ Displays all your habits.
 2. Enter Habit ID
 3. Confirm with `Y`
   
+## Logging Daily Habits
+<img width="550" height="297" alt="image" src="https://github.com/user-attachments/assets/f31ecd12-ed53-4cfa-a6e6-a72ea9c42773" />
 
+You will see all active habits:
 
+Exercise [0/1] Status: Pending
+To log:
+
+1. Press `L`
+2. Enter:
+   - Habit ID
+   - Value (e.g., 1)
+
+---
+
+## Viewing Progress
+
+Go to: `3) View Progress`
+
+### Progress Summary
+Shows:
+- Daily progress
+- Weekly progress
+- Monthly progress
+
+### Habit Log
+Shows historical entries for each habit
+
+---
+
+## Reminders
+
+Go to: `4) Set Reminders`
+
+### View Reminders
+Shows all reminders with:
+- Habit name
+- Time
+- Status (Enabled/Disabled)
+
+### Create Reminder
+1. Select `Create Reminder`
+2. Enter:
+   - Habit ID
+   - Time (HH:mm, e.g., 08:30)
+
+### Enable/Disable Reminder
+1. Select option
+2. Enter Reminder ID
+
+---
+
+## Account Management
+
+Go to: `5) Account Menu`
+
+### Logout
+Logs out the current user
+
+### Reset Password
+From main Account Menu:
+1. Enter username
+2. Enter secret word
+3. Enter new password
+
+---
+
+## Example Workflow
+
+1. Register account  
+2. Login  
+3. Create habit: "Drink Water", target 8  
+4. Log entries throughout the day  
+5. View progress summary  
+
+---
+
+## Troubleshooting
+
+**Login fails**
+- Check username/password
+- After multiple failures, account may lock
+
+**No habits showing**
+- Create a habit first under "Manage Habits"
+
+---
+
+## Exit
+At any menu, press:
+[X] Exit
+to close the application.
