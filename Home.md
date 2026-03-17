@@ -1,5 +1,28 @@
 # Deployment Guide
+## Step 1 — Get the files
 
+1. Open the project releases page:
+   https://github.com/andrew-7788/personal-habit-tracker/releases
+
+2. Download the most recent `.zip` file
+
+3. Unpack the zip into a folder (for example: Desktop or Documents)
+
+## Step 2 — Make sure your system is ready
+
+This application requires the .NET runtime to be installed.
+
+If you do not have it:
+
+Download it here:
+https://dotnet.microsoft.com/en-us/download/dotnet/10.0
+
+## Step 3 — Start the program
+
+1. Open a terminal or command prompt
+2. Navigate to the program location.
+3. Run the application with this command:
+`dotnet PersonalHabitTracker.dll`
 
 
 # User Documentation
