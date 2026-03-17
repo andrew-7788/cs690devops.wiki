@@ -1,4 +1,7 @@
-# Deployment Guide
+
+# Development Documentation
+
+# Deployment Documentation
 ## Download the files
 
 1. Open the project releases page:
