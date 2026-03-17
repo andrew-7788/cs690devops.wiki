@@ -22,7 +22,7 @@ https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 1. Open a terminal or command prompt
 2. Navigate to the program location.
 3. Run the application with this command:
-`dotnet PersonalHabitTracker.dll`
+`dotnet HabitTracker.dll`
 
 
 # User Documentation
