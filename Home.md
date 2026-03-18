@@ -1,6 +1,59 @@
 
 # Development Documentation
 
+## Overview
+
+Personal Habit Tracker is a console-based .NET application for creating habits, logging daily activity, viewing progress, and managing reminders.
+
+## Technology
+
+- C#
+- .NET console application
+- Text file storage
+
+## Run Locally
+
+Download or clone the repository to your computer:
+git clone https://github.com/andrew-7788/personal-habit-tracker.git
+
+Move into the project directory:
+`cd personal-habit-tracker`
+
+Build the application:
+`dotnet build`
+
+Start the application:
+`dotnet run`
+
+## Project Files
+
+- `Program.cs` application startup
+- `ConsoleUI.cs` menus and user interaction
+- `AuthManager.cs` login, register, reset password
+- `HabitManager.cs` habits, entries, reminders
+- `Reporter.cs` progress and habit history
+- `DataManager.cs` object/file conversion
+- `FileSaver.cs` file read/write operations
+- `Domain.cs` core models
+
+## Architecture
+
+This project uses a simple layered structure:
+
+- UI layer: `ConsoleUI.cs`
+- logic layer: `AuthManager.cs`, `HabitManager.cs`, `Reporter.cs`
+- data layer: `DataManager.cs`, `FileSaver.cs`
+
+## Data Storage
+
+Application data is stored in local text files.  
+The main files include user, habit, entry, schedule, and reminder data.
+
+## Version
+
+v1.0.0
+
+
 # Deployment Documentation
 ## Download the files
 
