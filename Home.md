@@ -11,13 +11,11 @@
 
 3. Unpack the zip into a folder (for example: Desktop or Documents)
 
-## Make sure your system is ready
+## System Requirements
 
 This application requires the .NET runtime to be installed.
 
-If you do not have it:
-
-Download it here:
+If you do not have it, download it here:
 https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 
 ## Start the program
@@ -69,7 +67,6 @@ Set reminders for habits
 
 ## Managing Habits
 <img width="547" height="247" alt="image" src="https://github.com/user-attachments/assets/a8807b2a-a459-451a-8327-95a997b4e314" />
-Go to: `2) Manage Habits`
 
 ### List Habits
 Displays all your habits.
